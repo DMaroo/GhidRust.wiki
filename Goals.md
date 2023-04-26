@@ -1,6 +1,7 @@
 Below I outline the various features and improvements I plan to implement and add to GhidRust:
 
  - [ ] Basic Rust decompilation (_In progress..._)
+ - [ ] Use Ghidra's `ClangTokenGroup` instead of custom parser built from JavaCC
  - [ ] "De-macrofication" i.e. finding macro expansions and replacing them with their macros
  - [ ] Add CI/CD
  - [ ] Add Ghidra docs
